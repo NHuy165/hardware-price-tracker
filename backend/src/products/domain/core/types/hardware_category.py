@@ -1,0 +1,25 @@
+from enum import Enum
+
+
+class HardwareCategory(str, Enum):
+    PREBUILT_DESKTOP = "PREBUILT_DESKTOP"
+    LAPTOP = "LAPTOP"
+    MINI_PC = "MINI_PC"
+    CPU = "CPU"
+    GPU = "GPU"
+    MAINBOARD = "MAINBOARD"
+    RAM = "RAM"
+    POWER_SUPPLY = "POWER_SUPPLY"
+    SSD = "SSD"
+    HDD = "HDD"
+    CASE = "CASE"
+    FAN = "FAN"
+    DESKTOP_MONITOR = "DESKTOP_MONITOR"
+    KEYBOARD = "KEYBOARD"
+    MOUSE = "MOUSE"
+    MICROPHONE = "MICROPHONE"
+    HEADSET = "HEADSET"
+    HEADPHONES = "HEADPHONES"
+    EARPHONES = "EARPHONES"
+    SPEAKER = "SPEAKER"
+    WEBCAM = "WEBCAM"

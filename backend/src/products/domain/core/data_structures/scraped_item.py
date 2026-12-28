@@ -1,0 +1,25 @@
+from dataclasses import dataclass
+from datetime import datetime
+
+from backend.src.products.domain.core.types.hardware_category import HardwareCategory
+from backend.src.products.domain.core.types.source import Source
+
+
+@dataclass(frozen=True)
+class ScrapedItem:
+    source: Source
+    category: HardwareCategory
+    id_in_source: str
+    name: str
+    variant_name: str | None
+    raw_specs: str
+
+    url: str
+
+    price: int | None
+    original_price: int | None
+
+    scraped_at: datetime
+
+    in_stock: bool
+    stock_num: int | None

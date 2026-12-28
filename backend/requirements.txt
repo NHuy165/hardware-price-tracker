@@ -1,0 +1,4 @@
+# Web scraping
+httpx
+beautifulsoup4
+lxml
