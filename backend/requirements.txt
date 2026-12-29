@@ -2,3 +2,7 @@
 httpx
 beautifulsoup4
 lxml
+
+pydantic
+
+fastapi[standard]
