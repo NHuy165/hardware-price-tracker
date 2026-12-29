@@ -10,16 +10,18 @@ class ScrapedItem:
     source: Source
     category: HardwareCategory
     id_in_source: str
-    name: str
+    name: str | None
     variant_name: str | None
-    raw_specs: str
+    raw_specs: str | None
 
     url: str
 
-    price: int | None
-    original_price: int | None
+    price: float | None
+    original_price: float | None
 
     scraped_at: datetime
+    published_at: datetime | None
+    updated_at: datetime | None
 
-    in_stock: bool
+    in_stock: bool | None
     stock_num: int | None

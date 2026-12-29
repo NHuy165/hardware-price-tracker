@@ -13,7 +13,7 @@ class ProcessedItem:
     source: Source
     category: HardwareCategory
     id_in_source: str
-    name: str
+    name: str | None
     variant_name: str | None
     specs: HardwareSpecs
 
@@ -24,5 +24,5 @@ class ProcessedItem:
 
     scraped_at: datetime
 
-    in_stock: bool
+    in_stock: bool | None
     stock_num: int | None
